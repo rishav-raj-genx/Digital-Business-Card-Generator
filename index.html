@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Business Card Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="form-panel">
+      <h1>Digital Business Card Generator</h1>
+      <p>Create a simple digital business card in seconds.</p>
+
+      <label for="nameInput">Name</label>
+      <input id="nameInput" type="text" placeholder="Your Name" />
+
+      <label for="roleInput">Role</label>
+      <input id="roleInput" type="text" placeholder="Job Title" />
+
+      <label for="bioInput">Bio</label>
+      <textarea id="bioInput" rows="3" placeholder="Short description"></textarea>
+
+      <label for="photoInput">Profile Image</label>
+      <input id="photoInput" type="file" accept="image/*" />
+
+      <label for="githubInput">GitHub</label>
+      <input id="githubInput" type="text" placeholder="https://github.com/username" />
+
+      <label for="linkedinInput">LinkedIn</label>
+      <input id="linkedinInput" type="text" placeholder="https://linkedin.com/in/username" />
+
+      <label for="websiteInput">Website</label>
+      <input id="websiteInput" type="text" placeholder="https://yourwebsite.com" />
+
+      <div class="template-buttons">
+        <button type="button" class="template-btn active" data-template="template-one">Template 1</button>
+        <button type="button" class="template-btn" data-template="template-two">Template 2</button>
+        <button type="button" class="template-btn" data-template="template-three">Template 3</button>
+      </div>
+
+      <div class="action-buttons">
+        <button id="downloadImageBtn" type="button">Download as Image</button>
+        <button id="downloadPdfBtn" type="button">Download as PDF</button>
+      </div>
+    </div>
+
+    <div class="preview-panel">
+      <h2>Preview</h2>
+      <div id="businessCard" class="business-card template-one">
+        <div class="card-top">
+          <img id="profileImage" src="https://via.placeholder.com/120" alt="Profile" />
+          <div>
+            <h3 id="previewName">Your Name</h3>
+            <p id="previewRole">Your Role</p>
+          </div>
+        </div>
+        <p id="previewBio">Your short bio appears here.</p>
+        <div class="social-links">
+          <a href="#" id="githubLink" class="social-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="#" id="linkedinLink" class="social-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#" id="websiteLink" class="social-link" target="_blank" rel="noopener noreferrer">Website</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
